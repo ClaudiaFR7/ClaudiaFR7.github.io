@@ -17,13 +17,15 @@ function setup() {
   createCanvas(600, 300);
 
   // 2. INICIALIZACIÓN de las variables.
-  xSol = width * 0.20;
-  ySol = height * 0.22;
+ xSol = width * 0.20;
+ ySol = height * 0.22;
   dSol = height * 0.25;
 
   // 3. Variables derivadas.
   xLuna = width * 0.80;
+ 
   yLuna = ySol;       // La luna está a la misma altura que el sol.
+  
   dLuna = dSol / 2;   // La luna tiene la mitad del diámetro del sol.
 
   // 4. DIBUJO DEL PAISAJE.
@@ -33,37 +35,24 @@ function setup() {
   noStroke();
 
   // Sol.
-  fill(255, 205, 0);
+ fill(255, 205, 0);
   circle(xSol, ySol, dSol);
 
   // Luna.
-  fill(220, 225, 235);
-  circle(xLuna, yLuna, dLuna);
+fill(220, 225, 235);
+circle(xLuna, yLuna, dLuna);
 
   // Montañas del fondo.
   fill(115, 145, 170);
-  triangle(0, 230, 120, 90, 250, 230);
-
-  fill(100, 130, 155);
-  triangle(140, 230, 320, 75, 470, 230);
-
+triangle(0, 230, 120, 90, 250, 230);
+ fill(100, 130, 155);
+ triangle(140, 230, 320, 75, 470, 230);
   fill(125, 150, 175);
   triangle(350, 230, 500, 110, 600, 230);
 
   // Prado.
   fill(75, 170, 80);
   rect(0, 230, width, 70);
-
-  // Hierba decorativa.
-  stroke(45, 130, 55);
-  strokeWeight(2);
-
-  line(50, 270, 55, 258);
-  line(55, 270, 62, 260);
-  line(180, 285, 185, 272);
-  line(300, 265, 305, 253);
-  line(420, 280, 425, 266);
-  line(540, 270, 545, 257);
 
 }
 </script>
