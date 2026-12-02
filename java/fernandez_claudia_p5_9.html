@@ -12,20 +12,20 @@ let x, y, v, d, r;
 
 function setup() {
   // 2. Inicialización: se ejecuta UNA SOLA VEZ.
-  createCanvas(800, 400);
+  createCanvas(600, 300);
 
   // Diámetro del sol: 15 % del lado menor.
-  d = min(width, height) * 0.15;
+  d = min(width, height) * 0.25;
 
   // Radio derivado del diámetro.
   r = d / 2;
 
   // Posición inicial: fuera del borde izquierdo.
   x = -r;
-  y = height * 0.35;
+  y = height * 0.60;
 
   // Avance horizontal por cada fotograma.
-  v = width / 400;
+  v = width / 200;
 }
 
 function draw() {
