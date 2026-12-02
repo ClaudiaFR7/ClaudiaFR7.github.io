@@ -1,30 +1,58 @@
 <!DOCTYPE html>
-<html lang="es">
+<html>
 <head>
   <meta charset="UTF-8">
-  <title>Práctica 9 - Animación del sol</title>
+  <title>Práctica 8 - Variables y geometría</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
 </head>
 <body>
 <script>
-// 1. Variables GLOBALES: se utilizan en setup() y draw().
-let x, y, v, d, r;
+
+// 1. DECLARACIÓN de variables.
+let xSol, ySol, dSol;
+let xLuna, yLuna, dLuna;
 
 function setup() {
-  // 2. Inicialización: se ejecuta UNA SOLA VEZ.
   createCanvas(600, 300);
 
-  // Diámetro del sol: 15 % del lado menor.
-  d = min(width, height) * 0.25;
+  // 2. INICIALIZACIÓN de las variables.
+ xSol = width * 0.20;
+ ySol = height * 0.22;
+  dSol = height * 0.25;
 
-  // Radio derivado del diámetro.
-  r = d / 2;
+  // 3. Variables derivadas.
+  xLuna = width * 0.80;
+ 
+  yLuna = ySol;       // La luna está a la misma altura que el sol.
+  
+  dLuna = dSol / 2;   // La luna tiene la mitad del diámetro del sol.
 
-  // Posición inicial: fuera del borde izquierdo.
-  x = -r;
-  y = height * 0.60;
+  // 4. DIBUJO DEL PAISAJE.
 
-  // Avance horizontal por cada fotograma.
+  // Cielo.
+  background(180, 220, 250);
+  noStroke();
+
+  // Sol.
+ fill(255, 205, 0);
+  circle(xSol, ySol, dSol);
+
+  // Luna.
+fill(220, 225, 235);
+circle(xLuna, yLuna, dLuna);
+
+  // Montañas del fondo.
+  fill(115, 145, 170);
+triangle(0, 230, 120, 90, 250, 230);
+ fill(100, 130, 155);
+ triangle(140, 230, 320, 75, 470, 230);
+  fill(125, 150, 175);
+  triangle(350, 230, 500, 110, 600, 230);
+
+  // Prado.
+  fill(75, 170, 80);
+  rect(0, 230, width, 70);
+// Avance horizontal por cada fotograma.
   v = width / 200;
 }
 
@@ -43,7 +71,9 @@ function draw() {
 
   // 4. Actualizar x para el SIGUIENTE fotograma.
   x = x + v;
+
 }
 </script>
 </body>
 </html>
+```
