@@ -27,20 +27,11 @@ function setup() {
   
   dLuna = dSol / 2;   // La luna tiene la mitad del diámetro del sol.
 
-  // 4. DIBUJO DEL PAISAJE.
+function draw() {
+  // 3. Se repinta el fondo: borra el fotograma anterior.
+  background(30, 30, 120);
 
-  // Cielo.
-  background(180, 220, 250);
-  noStroke();
-
-  // Sol.
- fill(255, 205, 0);
-  circle(xSol, ySol, dSol);
-
-  // Luna.
-fill(220, 225, 235);
-circle(xLuna, yLuna, dLuna);
-
+  // Suelo: geometría relativa al lienzo.
   // Montañas del fondo.
   fill(115, 145, 170);
 triangle(0, 230, 120, 90, 250, 230);
@@ -48,28 +39,18 @@ triangle(0, 230, 120, 90, 250, 230);
  triangle(140, 230, 320, 75, 470, 230);
   fill(125, 150, 175);
   triangle(350, 230, 500, 110, 600, 230);
-
   // Prado.
   fill(75, 170, 80);
   rect(0, 230, width, 70);
-// Avance horizontal por cada fotograma.
-  v = width / 200;
-}
-
-function draw() {
-  // 3. Se repinta el fondo: borra el fotograma anterior.
-  background(30, 30, 120);
-
-  // Suelo: geometría relativa al lienzo.
-  noStroke();
-  fill(20, 120, 40);
-  rect(0, height * 0.8, width, height * 0.2);
-
   // El sol se dibuja en su posición ACTUAL.
-  fill(255, 210, 0);
-  circle(x, y, d);
-
+ fill(255, 205, 0);
+  circle(xSol, ySol, dSol);
+  // Luna.
+fill(220, 225, 235);
+circle(xLuna, yLuna, dLuna);
   // 4. Actualizar x para el SIGUIENTE fotograma.
+  // Avance horizontal por cada fotograma.
+  v = width / 200;
   x = x + v;
 
 }
