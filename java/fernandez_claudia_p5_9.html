@@ -14,46 +14,27 @@ let xLuna, yLuna, dLuna;
 
 function setup() {
   createCanvas(600, 300);
-
-  // 2. INICIALIZACIÓN de las variables.
  xSol = width * 0.20;
  ySol = height * 0.22;
   dSol = height * 0.25;
-
-  // 3. Variables derivadas.
   xLuna = width * 0.80;
- 
   yLuna = ySol;
   dLuna = dSol / 2;
-
- 
-  // 4. Actualizar x para el SIGUIENTE fotograma.
-  // Avance horizontal por cada fotograma.
  let v = width / 200;
   xSol = xSol + v;}
+  
 function draw() {
-  // 3. Se repinta el fondo: borra el fotograma anterior.
   background(30, 30, 120);
-
-  // Suelo: geometría relativa al lienzo.
-
-  // Montañas del fondo.
   fill(115, 145, 170);
 triangle(0, 230, 120, 90, 250, 230);
  fill(100, 130, 155);
  triangle(140, 230, 320, 75, 470, 230);
   fill(125, 150, 175);
   triangle(350, 230, 500, 110, 600, 230);
- 
-  // Prado.
   fill(75, 170, 80);
   rect(0, 230, width, 70);
-
-  // El sol se dibuja en su posición ACTUAL.
  fill(255, 205, 0);
   circle(xSol, ySol, dSol);
-
-  // Luna.
 fill(220, 225, 235);
 circle(xLuna, yLuna, dLuna);
 }
