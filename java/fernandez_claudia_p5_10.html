@@ -15,16 +15,16 @@ function setup() {
 
   createCanvas(400, 400);
   // 2. INICIALIZACIÓN de las variables.
- xSol = width * 0.20;
- ySol = height * 0.22;
-  dSol = height * 0.25;
+ xSol = width * 0.1;
+ ySol = height * 0.1;
+  dSol = height * 0.075;
 
   // 3. Variables derivadas.
-  xLuna = width * 0.80;
+  xLuna = width * 0.75;
  
   yLuna = ySol;       // La luna está a la misma altura que el sol.
   
-  dLuna = dSol / 2; }  // La luna tiene la mitad del diámetro del sol.
+  dLuna = dSol; }  // La luna tiene el diámetro del sol.
 
 
 function draw() { 
