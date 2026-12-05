@@ -10,7 +10,8 @@
   // 1. DECLARACIÓN de variables.
 let xSol, ySol, dSol;
 let xLuna, yLuna, dLuna;
-
+let v;
+  let x;
 function setup() {
 
   createCanvas(400, 400);
@@ -18,7 +19,7 @@ function setup() {
  xSol = width * 0.1;
  ySol = height * 0.1;
   dSol = height * 0.075;
-
+v = width / 200;}
   // 3. Variables derivadas.
   xLuna = width * 0.75;
  
@@ -73,6 +74,8 @@ strokeWeight(0);
 
 fill(250, 0, 0)
 triangle(200, 50, 35, 150, 365, 150)
+   xSol = xSol + v;
+   xLuna = xLuna + v;
 
 }
 </script>
