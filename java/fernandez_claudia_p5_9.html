@@ -11,7 +11,7 @@
 // 1. DECLARACIÓN de variables.
 let xSol, ySol, dSol;
 let xLuna, yLuna, dLuna;
-
+let v
 function setup() {
   createCanvas(600, 300);
  xSol = width * 0.20;
@@ -20,7 +20,7 @@ function setup() {
   xLuna = width * 0.80;
   yLuna = ySol;
   dLuna = dSol / 2;
- let v = width / 200;
+  v = width / 200;
   xSol = xSol + v;}
   
 function draw() {
@@ -37,7 +37,7 @@ triangle(0, 230, 120, 90, 250, 230);
   circle(xSol, ySol, dSol);
 fill(220, 225, 235);
 circle(xLuna, yLuna, dLuna);
-  x = x + v;
+  Solx = Solx + v;
 }
 
 </script>
