@@ -12,7 +12,6 @@
 let xSol, ySol, dSol;
 let xLuna, yLuna, dLuna;
 let v
-let x = 50
 function setup() {
   createCanvas(600, 300);
  xSol = width * 0.20;
@@ -21,8 +20,7 @@ function setup() {
   xLuna = width * 0.80;
   yLuna = ySol;
   dLuna = dSol / 2;
-  v = width / 200;
-  xSol = xSol + v;}
+  v = width / 200;}
 
 function draw() {
   background(30, 30, 120);
@@ -38,7 +36,7 @@ triangle(0, 230, 120, 90, 250, 230);
   circle(xSol, ySol, dSol);
 fill(220, 225, 235);
 circle(xLuna, yLuna, dLuna);
-  Solx = Solx + v;
+  xSol = xSol + v;
 }
 
 </script>
