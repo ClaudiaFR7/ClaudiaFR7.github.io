@@ -12,9 +12,8 @@ let xSol, ySol, dSol;
 let xLuna, yLuna, dLuna;
 
 function setup() {
-  background(146, 218, 247)
-  createCanvas(400, 400);
 
+  createCanvas(400, 400);
   // 2. INICIALIZACIÓN de las variables.
  xSol = width * 0.20;
  ySol = height * 0.22;
@@ -28,7 +27,9 @@ function setup() {
   dLuna = dSol / 2; }  // La luna tiene la mitad del diámetro del sol.
 
 
-function draw() {
+function draw() { 
+  background(146, 218, 247)
+
 //sol
   fill(254, 255, 48);
   circle(40, 40, 30);
