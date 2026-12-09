@@ -17,7 +17,7 @@ function setup() {
   createCanvas(400, 400);
   S = min(width, height) * 0.20;
   xNube = -S;
-  yNube = height * 0.30;
+  yNube = height * 0.10;
   vNube = width / 400;
   dLateral = S * 0.70;
 } 
@@ -62,6 +62,7 @@ line (240, 235, 325,235);
 
   // 5. Dibujamos las tres partes de la nube.
   fill(255);
+  strokeWeight(2);
   circle(xIzq, yNube, dLateral);
   circle(xDer, yNube, dLateral);
   circle(xNube, yNube, S);
