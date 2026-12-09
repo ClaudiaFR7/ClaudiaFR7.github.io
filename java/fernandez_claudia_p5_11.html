@@ -1,1 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 10</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+  // 1. DECLARACIÓN de variables.
 
+let xNube, yNube, vNube, S;
+let dLateral, xIzq, xDer;
+
+function setup() {
+
+  createCanvas(400, 400);
+  S = min(width, height) * 0.20;
+  xNube = -S;
+  yNube = height * 0.30;
+  vNube = width / 400;
+  dLateral = S * 0.70;
+} 
+function draw() { 
+  background(146, 218, 247)
+
+//sol
+  fill(254, 255, 48);
+  circle(xSol, ySol, dSol);
+  //luna
+  fill(107, 107, 107);
+  arc(xLuna, yLuna, wLuna, hLuna, HALF_PI, 3*HALF_PI);
+  
+fill(0, 200, 0);
+  rect(0, 350, 400, 50);
+  // 1. Rectángulo base de la casa
+ fill(235, 213, 19, 200);
+  rect(50, 150, 300, 200);
+
+
+  // 2. Puerta
+  fill(87, 79, 34);
+  rect(175, 275, 50, 75);
+
+//3 Manilla d la puerta
+fill (200, 0, 0);
+rect(208, 305, 8, 8);
+
+
+  // 4. Ventana
+stroke(87, 79, 34);
+strokeWeight(4);
+ fill(0, 0, 250, 190);
+  rect(75, 200, 85, 70);
+line(117, 200, 117, 270);
+line (75, 235, 160,235);
+
+  // 5. Ventana 2
+  fill(0, 0, 250, 190);
+  rect(240, 200, 85, 70);
+line(282, 200, 282, 270);
+line (240, 235, 325,235);
+  xIzq = xNube - S * 0.40;
+  xDer = xNube + S * 0.40;
+
+
+  // 5. Dibujamos las tres partes de la nube.
+  fill(255);
+  circle(xIzq, yNube, dLateral);
+  circle(xDer, yNube, dLateral);
+  circle(xNube, yNube, S);
+
+
+  // 6. Actualizamos UNA sola posición principal.
+  xNube = xNube + vNube;
+
+//7. Tejado
+
+strokeWeight(0);
+
+fill(250, 0, 0)
+triangle(200, 50, 35, 150, 365, 150)
+
+
+}
+</script>
+</body>
+</html>
