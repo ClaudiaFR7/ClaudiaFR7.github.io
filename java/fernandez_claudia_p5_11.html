@@ -26,11 +26,7 @@ function draw() {
 
 //sol
   fill(254, 255, 48);
-  circle(xSol, ySol, dSol);
-  //luna
-  fill(107, 107, 107);
-  arc(xLuna, yLuna, wLuna, hLuna, HALF_PI, 3*HALF_PI);
-  
+  circle(80, 22 ,25 );
 fill(0, 200, 0);
   rect(0, 350, 400, 50);
   // 1. Rectángulo base de la casa
@@ -69,18 +65,14 @@ line (240, 235, 325,235);
   circle(xIzq, yNube, dLateral);
   circle(xDer, yNube, dLateral);
   circle(xNube, yNube, S);
-
-
-  // 6. Actualizamos UNA sola posición principal.
-  xNube = xNube + vNube;
-
+  
 //7. Tejado
-
 strokeWeight(0);
 
 fill(250, 0, 0)
 triangle(200, 50, 35, 150, 365, 150)
-
+  // 6. Actualizamos UNA sola posición principal.
+  xNube = xNube + vNube;
 
 }
 </script>
