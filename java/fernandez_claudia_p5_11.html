@@ -24,10 +24,13 @@ function setup() {
 function draw() { 
   background(146, 218, 247)
 
-//sol
-  fill(254, 255, 48);
-  circle(80, 22 ,25 );
-fill(0, 200, 0);
+  // 5. Dibujamos las tres partes de la nube.
+  fill(255);
+  fill(0, 200, 0);
+  strokeWeight(2);
+  circle(xIzq, yNube, dLateral);
+  circle(xDer, yNube, dLateral);
+  circle(xNube, yNube, S);
   rect(0, 350, 400, 50);
   // 1. Rectángulo base de la casa
  fill(235, 213, 19, 200);
@@ -60,12 +63,7 @@ line (240, 235, 325,235);
   xDer = xNube + S * 0.40;
 
 
-  // 5. Dibujamos las tres partes de la nube.
-  fill(255);
-  strokeWeight(2);
-  circle(xIzq, yNube, dLateral);
-  circle(xDer, yNube, dLateral);
-  circle(xNube, yNube, S);
+
   
 //7. Tejado
 strokeWeight(0);
