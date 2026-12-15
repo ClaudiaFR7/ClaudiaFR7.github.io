@@ -32,12 +32,12 @@ let radioNeptuno, diametroNeptuno, anguloNeptuno;
 // Coordenadas calculadas de la Tierra.
 let xTierra, yTierra;
 let xMercurio, yMercurio;
-  let Venusx, Venusy;
-   let Martex, Martey;
- let Jupiterx, Jupitery;
-   let Saturnox, Saturnoy;
-   let Uranox, Uarnoy;
- let Neptunox, Neptunoy;
+  let xVenus, yVenus;
+   let xMarte, yMarte;
+ let xJupiter, yJupiter;
+   let xSaturno, ySaturno;
+   let xUrano, yUrano;
+ let xNeptuno, yNeptuno;
 
 function setup() {
   // 3. CREAMOS EL LIENZO
@@ -160,8 +160,8 @@ function setup() {
 
 
   // MARTE
-    xMarte = centroX + cos(anguloTierra) * radioTierra;
-  yTierra = centroY + sin(anguloTierra) * radioTierra;
+    xMarte = centroX + cos(anguloMarte) * radioMarte;
+  yMarte = centroY + sin(anguloMarte) * radioMarte;
   fill(220, 100, 65);
   circle(
     centroX + cos(anguloMarte) * radioMarte,
