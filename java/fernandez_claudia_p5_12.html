@@ -31,7 +31,13 @@ let radioNeptuno, diametroNeptuno, anguloNeptuno;
 
 // Coordenadas calculadas de la Tierra.
 let xTierra, yTierra;
-
+let xMercurio, yMercurio;
+  let Venusx, Venusy;
+   let Martex, Martey;
+ let Jupiterx, Jupitery;
+   let Saturnox, Saturnoy;
+   let Uranox, Uarnoy;
+ let Neptunox, Neptunoy;
 
 function setup() {
   // 3. CREAMOS EL LIENZO
@@ -125,6 +131,8 @@ function setup() {
 
   // 8. PLANETAS
   // MERCURIO
+    xTierra = centroX + cos(anguloTierra) * radioTierra;
+  yTierra = centroY + sin(anguloTierra) * radioTierra;
   fill(165);
   circle(
     centroX + cos(anguloMercurio) * radioMercurio,
@@ -134,6 +142,8 @@ function setup() {
 
 
   // VENUS
+    xTierra = centroX + cos(anguloTierra) * radioTierra;
+  yTierra = centroY + sin(anguloTierra) * radioTierra;
   fill(235, 210, 165);
   circle(
     centroX + cos(anguloVenus) * radioVenus,
@@ -150,6 +160,8 @@ function setup() {
 
 
   // MARTE
+    xMarte = centroX + cos(anguloTierra) * radioTierra;
+  yTierra = centroY + sin(anguloTierra) * radioTierra;
   fill(220, 100, 65);
   circle(
     centroX + cos(anguloMarte) * radioMarte,
@@ -159,6 +171,8 @@ function setup() {
 
 
   // JÚPITER
+    xTierra = centroX + cos(anguloTierra) * radioTierra;
+  yTierra = centroY + sin(anguloTierra) * radioTierra;
   fill(200, 155, 110);
   circle(
     centroX + cos(anguloJupiter) * radioJupiter,
@@ -168,6 +182,8 @@ function setup() {
 
 
   // SATURNO
+    xTierra = centroX + cos(anguloTierra) * radioTierra;
+  yTierra = centroY + sin(anguloTierra) * radioTierra;
   fill(215, 200, 150);
   circle(
     centroX + cos(anguloSaturno) * radioSaturno,
@@ -177,6 +193,8 @@ function setup() {
 
 
   // URANO
+    xTierra = centroX + cos(anguloTierra) * radioTierra;
+  yTierra = centroY + sin(anguloTierra) * radioTierra;
   fill(125, 215, 220);
   circle(
     centroX + cos(anguloUrano) * radioUrano,
@@ -186,6 +204,8 @@ function setup() {
 
 
   // NEPTUNO
+    xTierra = centroX + cos(anguloTierra) * radioTierra;
+  yTierra = centroY + sin(anguloTierra) * radioTierra;
   fill(65, 110, 220);
   circle(
     centroX + cos(anguloNeptuno) * radioNeptuno,
