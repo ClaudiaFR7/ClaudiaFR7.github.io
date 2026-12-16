@@ -30,7 +30,7 @@ let radioNeptuno, diametroNeptuno, anguloNeptuno;
 
 
 // Coordenadas calculadas de la Tierra.
-let xTierra, yTierra;
+let xTierra, yTierra, thetaTierra;
 let xMercurio, yMercurio;
   let xVenus, yVenus;
    let xMarte, yMarte;
@@ -156,6 +156,7 @@ function setup() {
   // TIERRA: calculamos sus coordenadas antes de dibujar.
   xTierra = centroX + cos(anguloTierra) * radioTierra;
   yTierra = centroY + sin(anguloTierra) * radioTierra;
+  thetaTierra= thetaTierra + velocidadTierra,
   fill(50, 140, 230);
   circle(xTierra, yTierra, diametroTierra);
 
