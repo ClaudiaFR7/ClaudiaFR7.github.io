@@ -73,7 +73,7 @@ function setup() {
   // TIERRA
   radioTierra = escala * 0.20;
   diametroTierra = diametroSol * 0.28;
-  anguloTierra = anguloTierra + velocidadTierra;
+  anguloTierra = 0;
   velocidadTierra = 0.01;
 
 
@@ -106,7 +106,7 @@ function setup() {
   diametroNeptuno = escala * 0.030;
   anguloNeptuno = 7 * PI / 4;
 
-
+function draw (){
   // 5. FONDO
   background(12, 20, 43);
 
@@ -156,7 +156,7 @@ function setup() {
   // TIERRA: calculamos sus coordenadas antes de dibujar.
   xTierra = centroX + cos(anguloTierra) * radioTierra;
   yTierra = centroY + sin(anguloTierra) * radioTierra;
-  thetaTierra= thetaTierra + velocidadTierra,
+ anguloTierra = anguloTierra + velocidadTierra;
   fill(50, 140, 230);
   circle(xTierra, yTierra, diametroTierra);
 
